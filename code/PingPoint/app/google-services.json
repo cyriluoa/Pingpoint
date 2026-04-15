@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "31147573007",
+    "project_id": "pingpoint-fec38",
+    "storage_bucket": "pingpoint-fec38.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31147573007:android:0e0e4c5b363d0aaf3ec87a",
+        "android_client_info": {
+          "package_name": "com.cyril.pingpoint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2wUTwovWcbHgq0E3-tuOrI3kcIV6_O-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

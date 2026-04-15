@@ -1,0 +1,43 @@
+# Android Studio
+*.iml
+.gradle
+/local.properties
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Build outputs
+build
+app/build
+captures
+.externalNativeBuild
+.cxx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin
+
+# Logs
+*.log
+
+# Keystore files
+*.jks
+*.keystore
+
+# Temp files
+*.tmp
+*.swp
+
+# Nested project support
+**/local.properties
+**/.gradle/
+**/build/
+**/app/build/
+**/.idea/
+**/*.iml

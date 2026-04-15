@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.cyril.pingpoint.ui.auth.LoginFragment"
+        android:label="Login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.cyril.pingpoint.ui.auth.RegisterFragment"
+        android:label="Register">
+        <action
+            android:id="@+id/action_registerFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.cyril.pingpoint.ui.home.HomeFragment"
+        android:label="Home">
+
+        <action
+            android:id="@+id/action_homeFragment_to_placesManagerFragment"
+            app:destination="@id/placesManagerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_viewRoomDataFragment"
+            app:destination="@id/viewRoomDataFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_historyHostFragment"
+            app:destination="@id/historyHostFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_groupManagerFragment"
+            app:destination="@id/groupManagerFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_taskFragment"
+            app:destination="@id/taskFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/visitStatisticsFragment"
+        android:name="com.cyril.pingpoint.ui.places.visits.VisitStatisticsFragment"
+        android:label="Visit Statistics">
+
+        <argument
+            android:name="placeId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/placesManagerFragment"
+        android:name="com.cyril.pingpoint.ui.places.PlacesManagerFragment"
+        android:label="Places">
+
+        <action
+            android:id="@+id/action_placesManagerFragment_to_addPlaceFragment"
+            app:destination="@id/addPlaceFragment" />
+
+        <action
+            android:id="@+id/action_placesManagerFragment_to_viewPlaceFragment"
+            app:destination="@id/viewPlaceFragment" />
+        <action
+            android:id="@+id/action_placesManagerFragment_to_placesMapFragment"
+            app:destination="@id/placesMapFragment" />
+        <action
+            android:id="@+id/action_placesManagerFragment_to_visitsFragment"
+            app:destination="@id/visitsFragment" />
+        <action
+            android:id="@+id/action_placesManagerFragment_to_taskFragment"
+            app:destination="@id/taskFragment" />
+        <action
+            android:id="@+id/action_placesManagerFragment_to_visitStatisticsFragment"
+            app:destination="@id/visitStatisticsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addPlaceFragment"
+        android:name="com.cyril.pingpoint.ui.places.AddPlaceFragment"
+        android:label="Add place" />
+
+    <fragment
+        android:id="@+id/viewPlaceFragment"
+        android:name="com.cyril.pingpoint.ui.places.view.ViewPlaceFragment"
+        android:label="Place">
+        <argument
+            android:name="placeId"
+            app:argType="string" />
+    </fragment>
+    <fragment
+        android:id="@+id/placesMapFragment"
+        android:name="com.cyril.pingpoint.ui.places.map.PlacesMapFragment"
+        android:label="PlacesMapFragment" />
+    <fragment
+        android:id="@+id/viewRoomDataFragment"
+        android:name="com.cyril.pingpoint.ui.home.room.ViewRoomDataFragment"
+        android:label="ViewRoomDataFragment" />
+    <fragment
+        android:id="@+id/historyHostFragment"
+        android:name="com.cyril.pingpoint.ui.history.HistoryHostFragment"
+        android:label="HistoryHostFragment" />
+    <fragment
+        android:id="@+id/groupManagerFragment"
+        android:name="com.cyril.pingpoint.ui.groups.GroupManagerFragment"
+        android:label="GroupManagerFragment" >
+        <action
+            android:id="@+id/action_groupManagerFragment_to_addGroupFragment"
+            app:destination="@id/addGroupFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addGroupFragment"
+        android:name="com.cyril.pingpoint.ui.groups.AddGroupFragment"
+        android:label="AddGroupFragment" />
+    <fragment
+        android:id="@+id/visitsFragment"
+        android:name="com.cyril.pingpoint.ui.places.visits.VisitsFragment"
+        android:label="VisitsFragment" >
+        <argument
+            android:name="placeId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/taskFragment"
+        android:name="com.cyril.pingpoint.ui.tasks.TasksFragment"
+        android:label="Tasks">
+
+        <!-- Optional. Default empty string = "no place scope" -->
+        <argument
+            android:name="placeId"
+            app:argType="string"
+            android:defaultValue="" />
+        <action
+            android:id="@+id/action_taskFragment_to_addTaskFragment"
+            app:destination="@id/addTaskFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addTaskFragment"
+        android:name="com.cyril.pingpoint.ui.tasks.add.AddTaskFragment"
+        android:label="AddTaskFragment" />
+
+</navigation>

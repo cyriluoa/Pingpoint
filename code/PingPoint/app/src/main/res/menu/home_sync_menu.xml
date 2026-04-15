@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_sync_places_from_cloud"
+        android:title="Sync places from cloud" />
+
+    <item
+        android:id="@+id/action_sync_geofences_local"
+        android:title="Re-register geofences (local)" />
+
+</menu>

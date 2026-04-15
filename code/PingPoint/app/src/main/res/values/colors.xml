@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Core -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Dark surfaces (background layers) -->
+    <color name="bg_primary">#FF000000</color>        <!-- pure black -->
+    <color name="bg_secondary">#FF121212</color>      <!-- cards / panels -->
+    <color name="bg_tertiary">#FF1C1C1E</color>        <!-- raised widgets -->
+    <color name="bg_quaternary">#FF2A2A2D</color>     <!-- subtle contrast -->
+
+    <!-- Borders / outlines -->
+    <color name="outline_primary">#FFFFFFFF</color>   <!-- white outlines -->
+    <color name="outline_secondary">#FF3A3A3C</color> <!-- subtle dividers -->
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FFB0B0B0</color>
+    <color name="text_tertiary">#FF8E8E93</color>
+
+    <!-- Accent (use sparingly) -->
+    <color name="accent">#4DA3FF</color>
+    <color name="accent_primary">#FF0A84FF</color>    <!-- iOS/Uber-like blue -->
+    <color name="accent_success">#FF30D158</color>    <!-- confirm / done -->
+    <color name="accent_warning">#FFFF9F0A</color>    <!-- optional -->
+    <color name="accent_error">#FFFF453A</color>
+
+    <!-- Distance-based blues -->
+    <color name="distance_near">#0A84FF</color>
+    <color name="distance_mid">#4DA3FF</color>
+    <color name="distance_far">#8EC5FF</color>
+
+</resources>

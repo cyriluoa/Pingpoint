@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_radius"
+        android:title="Radius (meters)" />
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout" />
+    <item
+        android:id="@+id/action_clear_all_fences"
+        android:title="Clear all geofences (dev)."/>
+    <item
+        android:id="@+id/action_view_room_data"
+        android:title="View places in room"/>
+
+</menu>
